@@ -1,0 +1,10 @@
+2025-11-13 13:46:30,900 - INFO - Requesting feed: https://indianexpress.com/section/education/feed/
+2025-11-13 13:47:04,141 - INFO - Fetched 200 entries from https://indianexpress.com/section/education/feed/
+2025-11-13 13:47:05,150 - INFO - Requesting feed: https://www.indiatoday.in/rss/1206578
+2025-11-13 13:47:07,967 - INFO - Fetched 20 entries from https://www.indiatoday.in/rss/1206578
+2025-11-13 13:47:08,974 - INFO - Requesting feed: https://www.news18.com/commonfeeds/v1/eng/rss/education-career.xml
+2025-11-13 13:47:09,728 - WARNING - Non-200 (403) for https://www.news18.com/commonfeeds/v1/eng/rss/education-career.xml. Attempting to parse anyway.
+2025-11-13 13:47:09,730 - INFO - Fetched 0 entries from https://www.news18.com/commonfeeds/v1/eng/rss/education-career.xml
+2025-11-13 13:47:10,737 - INFO - Requesting feed: https://www.thehindu.com/education/feeder/default.rss
+2025-11-13 13:47:11,687 - INFO - Fetched 100 entries from https://www.thehindu.com/education/feeder/default.rss
+2025-11-13 13:47:11,691 - INFO - Saved 320 articles to news_data.json
